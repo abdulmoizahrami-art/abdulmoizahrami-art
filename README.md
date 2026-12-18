@@ -3,7 +3,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=220&section=header&text=Abdulmoiz%20Ahrami&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20%26%20Flutter%20Developer&descAlignY=58&descSize=18" width="100%" />
+<img src="./Modern%20AI%20Learning%20Workspace.png" width="100%" alt="Profile Banner">
+type=waving&color=0:141E30,100:243B55&height=220&section=header&text=Abdulmoiz%20Ahrami&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20%26%20Flutter%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 # Hi, I'm Abdulmoiz Ehrami 👋
 
